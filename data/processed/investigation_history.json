@@ -1,0 +1,9 @@
+[
+  {
+    "timestamp": "2026-12-02T21:29:33",
+    "prediction": "ham",
+    "spam_probability": 0.2987,
+    "evidence_count": 0,
+    "relationship_count": 0
+  }
+]
